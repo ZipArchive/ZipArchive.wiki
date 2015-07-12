@@ -1,0 +1,3 @@
+BIG thanks to [Sam Soffes](http://github.com/soffes] for creating the original Objective-C `SSZipArchive` which has been renamed to `ZipArchive`. We would also like to thank [Aish](http://code.google.com/p/ziparchive) for building the original ZipArchive. The project that inspired this project.
+
+Thank you [@randomsequence](https://github.com/randomsequence) for implementing the creation support tech and to [@johnezang](https://github.com/johnezang) for all his amazing help along the way.
